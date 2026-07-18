@@ -1,0 +1,248 @@
+[
+  {
+    "name": "Budi",
+    "gender": "male",
+    "confidence": 0.95,
+    "createdAt": "2026-07-18T16:10:01.000Z"
+  },
+  {
+    "name": "Siti",
+    "gender": "female",
+    "confidence": 0.97,
+    "createdAt": "2026-07-18T16:10:02.000Z"
+  },
+  {
+    "name": "Agus",
+    "gender": "male",
+    "confidence": 0.9,
+    "createdAt": "2026-07-18T16:10:03.000Z"
+  },
+  {
+    "name": "Dewi",
+    "gender": "female",
+    "confidence": 0.96,
+    "createdAt": "2026-07-18T16:10:04.000Z"
+  },
+  {
+    "name": "Rizky",
+    "gender": "male",
+    "confidence": 0.88,
+    "createdAt": "2026-07-18T16:10:05.000Z"
+  },
+  {
+    "name": "Putri",
+    "gender": "female",
+    "confidence": 0.93,
+    "createdAt": "2026-07-18T16:10:06.000Z"
+  },
+  {
+    "name": "Andi",
+    "gender": "male",
+    "confidence": 0.91,
+    "createdAt": "2026-07-18T16:10:07.000Z"
+  },
+  {
+    "name": "Ayu",
+    "gender": "female",
+    "confidence": 0.94,
+    "createdAt": "2026-07-18T16:10:08.000Z"
+  },
+  {
+    "name": "Bayu",
+    "gender": "male",
+    "confidence": 0.89,
+    "createdAt": "2026-07-18T16:10:09.000Z"
+  },
+  {
+    "name": "Rina",
+    "gender": "female",
+    "confidence": 0.92,
+    "createdAt": "2026-07-18T16:10:10.000Z"
+  },
+  {
+    "name": "Dimas",
+    "gender": "male",
+    "confidence": 0.87,
+    "createdAt": "2026-07-18T16:10:11.000Z"
+  },
+  {
+    "name": "Wulan",
+    "gender": "female",
+    "confidence": 0.9,
+    "createdAt": "2026-07-18T16:10:12.000Z"
+  },
+  {
+    "name": "Fajar",
+    "gender": "male",
+    "confidence": 0.86,
+    "createdAt": "2026-07-18T16:10:13.000Z"
+  },
+  {
+    "name": "Indah",
+    "gender": "female",
+    "confidence": 0.95,
+    "createdAt": "2026-07-18T16:10:14.000Z"
+  },
+  {
+    "name": "Eko",
+    "gender": "male",
+    "confidence": 0.85,
+    "createdAt": "2026-07-18T16:10:15.000Z"
+  },
+  {
+    "name": "James",
+    "gender": "male",
+    "confidence": 0.98,
+    "createdAt": "2026-07-18T16:10:16.000Z"
+  },
+  {
+    "name": "Emily",
+    "gender": "female",
+    "confidence": 0.97,
+    "createdAt": "2026-07-18T16:10:17.000Z"
+  },
+  {
+    "name": "William",
+    "gender": "male",
+    "confidence": 0.96,
+    "createdAt": "2026-07-18T16:10:18.000Z"
+  },
+  {
+    "name": "Olivia",
+    "gender": "female",
+    "confidence": 0.95,
+    "createdAt": "2026-07-18T16:10:19.000Z"
+  },
+  {
+    "name": "Benjamin",
+    "gender": "male",
+    "confidence": 0.93,
+    "createdAt": "2026-07-18T16:10:20.000Z"
+  },
+  {
+    "name": "Sophia",
+    "gender": "female",
+    "confidence": 0.94,
+    "createdAt": "2026-07-18T16:10:21.000Z"
+  },
+  {
+    "name": "Henry",
+    "gender": "male",
+    "confidence": 0.91,
+    "createdAt": "2026-07-18T16:10:22.000Z"
+  },
+  {
+    "name": "Charlotte",
+    "gender": "female",
+    "confidence": 0.92,
+    "createdAt": "2026-07-18T16:10:23.000Z"
+  },
+  {
+    "name": "Jack",
+    "gender": "male",
+    "confidence": 0.9,
+    "createdAt": "2026-07-18T16:10:24.000Z"
+  },
+  {
+    "name": "Amelia",
+    "gender": "female",
+    "confidence": 0.93,
+    "createdAt": "2026-07-18T16:10:25.000Z"
+  },
+  {
+    "name": "Thomas",
+    "gender": "male",
+    "confidence": 0.88,
+    "createdAt": "2026-07-18T16:10:26.000Z"
+  },
+  {
+    "name": "Grace",
+    "gender": "female",
+    "confidence": 0.89,
+    "createdAt": "2026-07-18T16:10:27.000Z"
+  },
+  {
+    "name": "Daniel",
+    "gender": "male",
+    "confidence": 0.87,
+    "createdAt": "2026-07-18T16:10:28.000Z"
+  },
+  {
+    "name": "Chloe",
+    "gender": "female",
+    "confidence": 0.9,
+    "createdAt": "2026-07-18T16:10:29.000Z"
+  },
+  {
+    "name": "Oliver",
+    "gender": "male",
+    "confidence": 0.86,
+    "createdAt": "2026-07-18T16:10:30.000Z"
+  },
+  {
+    "name": "budi",
+    "gender": "male",
+    "confidence": 0.99,
+    "createdAt": "2026-07-18T16:08:50.869Z"
+  },
+  {
+    "name": "agus",
+    "gender": "male",
+    "confidence": 0.99,
+    "createdAt": "2026-07-18T16:09:12.845Z"
+  },
+  {
+    "name": "putri",
+    "gender": "female",
+    "confidence": 1,
+    "createdAt": "2026-07-18T16:09:28.870Z"
+  },
+  {
+    "name": "yanto",
+    "gender": "male",
+    "confidence": 0.99,
+    "createdAt": "2026-07-18T16:17:37.044Z"
+  },
+  {
+    "name": "yanti",
+    "gender": "female",
+    "confidence": 0.85,
+    "createdAt": "2026-07-18T16:17:53.016Z"
+  },
+  {
+    "name": "kian",
+    "gender": "male",
+    "confidence": 1,
+    "createdAt": "2026-07-18T16:18:35.244Z"
+  },
+  {
+    "name": "shejbdjsjs",
+    "gender": "male",
+    "confidence": 0.42,
+    "createdAt": "2026-07-18T16:18:56.517Z"
+  },
+  {
+    "name": "john doe",
+    "gender": "male",
+    "confidence": 1,
+    "createdAt": "2026-07-18T16:19:34.695Z"
+  },
+  {
+    "name": "keishia",
+    "gender": "female",
+    "confidence": 0.85,
+    "createdAt": "2026-07-18T16:19:51.399Z"
+  },
+  {
+    "name": "siti",
+    "gender": "female",
+    "confidence": 1,
+    "createdAt": "2026-07-18T16:25:29.112Z"
+  },
+  {
+    "name": "alex",
+    "gender": "male",
+    "confidence": 0.99,
+    "createdAt": "2026-07-18T16:25:42.021Z"
+  }
+]
